@@ -3,7 +3,7 @@ window.ESTER_CONFIG = {
   instagram: 'https://www.instagram.com/fisio.esterpimenta/',
   mensagem: 'Olá, Dra. Ester! Conheci seu site e gostaria de informações sobre a avaliação de fisioterapia pélvica.',
   crefito: 'CREFITO 435654',
-  logo: 'logos/marrom.png',
+  logo: 'marrom.png',
   foto: '',
   google: { nota: '5,0', total: 40, data: '15/12/2026', url: 'https://www.google.com/maps/search/?api=1&query=Ester+Pimenta+Fisioterapeuta+P%C3%A9lvica+Contagem&query_place_id=ChIJ4fp9aIOVpgARDUIa1uLJFxE' },
   depoimentos: [],
