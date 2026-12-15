@@ -4,7 +4,7 @@
   const wa = (message = c.mensagem) => `https://wa.me/${c.whatsapp}?text=${encodeURIComponent(message)}`;
   document.querySelectorAll('[data-wa]').forEach(a => a.href = wa(a.dataset.waMessage || c.mensagem));
   document.querySelectorAll('[data-instagram]').forEach(a => a.href = c.instagram);
-  document.querySelectorAll('[data-logo]').forEach(img => { if (c.logo) { img.addEventListener('error', () => { if (!img.src.endsWith('/assets/logo.svg')) img.src = 'assets/logo.svg'; }, {once: true}); img.src = c.logo; } });
+  document.querySelectorAll('[data-logo]').forEach(img => { if (c.logo) { img.addEventListener('error', () => { if (!img.src.endsWith('/logo.svg')) img.src = 'logo.svg'; }, {once: true}); img.src = c.logo; } });
   document.querySelectorAll('[data-crefito]').forEach(el => el.textContent = c.crefito);
   const photo = document.querySelector('[data-photo]');
   if (c.foto && photo) {
