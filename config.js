@@ -9,6 +9,6 @@ window.ESTER_CONFIG = {
   depoimentos: [],
   clinicas: [
     { nome: 'Fisiocentro', bairro: 'Eldorado · Contagem/MG', endereco: 'Avenida José Faria da Rocha, 4408 — Eldorado, Contagem/MG', mapa: 'https://www.google.com/maps/search/?api=1&query=Fisiocentro+Avenida+Jos%C3%A9+Faria+da+Rocha+4408+Contagem+MG' }, // Confirmar vínculo e endereço antes de publicar.
-    { nome: 'Pilares', bairro: 'Novo Eldorado · Contagem/MG', endereco: 'Rua Ipuera, 969 — Novo Eldorado, Contagem/MG, CEP 32341-240, Brasil', mapa: 'https://www.google.com/maps/search/?api=1&query=Rua%20Ipuera%2C%20969%2C%20Novo%20Eldorado%2C%20Contagem%20MG%2C%2032341-240%2C%20Brasil' } // Endereço informado pela profissional. Nome comercial a confirmar.
+    { nome: 'Pilares', bairro: 'Novo Eldorado · Contagem/MG', endereco: 'Rua Ipuera, 969 — Novo Eldorado, Contagem/MG', mapa: 'https://www.google.com/maps/search/?api=1&query=Rua%20Ipuera%2C%20969%2C%20Novo%20Eldorado%2C%20Contagem%20MG%2C%2032341-240%2C%20Brasil' } // Endereço informado pela profissional. Nome comercial a confirmar.
   ]
 };
