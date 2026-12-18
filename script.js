@@ -107,85 +107,85 @@
       autor: 'Luciane Arruda',
       texto: 'Ester, passando para agradecer por todos seu profissionalismo,atendimento e competência. O tratamento fez toda diferença em minha qualidade de vida. Recomendo de olhos fechados. Você me ajudou mais do q imagina. Bjos',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Ana Clara Rodrigues',
       texto: 'Ótima profissional, atendimento de excelência, Ester é muito cuidado e atenciosa, me deixou a vontade durante todo o tratamento.',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Dafiny Diniz',
       texto: 'Ester é uma ótima profissional, muito carismática! Fiz a fisioterapia durante minha gestação e me ajudou muito durante meu parto normal! Inclusive as médicas durante o parto parabenizaram a fisioterapeuta pelo excelente trabalho! Foi fundamental para a hora do parto',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Gabriele Porto',
       texto: 'Atendimento maravilhoso, a Ester é uma excelente profissional, muito atenciosa e paciente, recomendo demais.',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Tayná Cunha',
       texto: 'Gostaria de agradecer pelo seu atendimento atencioso, cuidadoso e acolhedor.\n\nEm um momento tão delicado e especial como a gestação, faz toda a diferença ser cuidada com tanto carinho, respeito e atenção. Você tornou esse momento mais tranquilo, leve e especial.\n\nMuito obrigada por todo cuidado, carinho e dedicação. Sou muito grata por você ter feito parte desse momento tão importante da minha vida! 💗',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Giovana Moreira',
       texto: 'Não tenho palavras suficientes para expressar minha gratidão à Dra. Ester. Tive vaginismo e, desde a nossa primeira consulta, fui acolhida com muito carinho e respeito.\nDurante todo o tratamento, a Dra. Ester foi extremamente cuidadosa, respeitosa e atenciosa em cada intervenção, sempre esclarecendo minhas dúvidas e me deixando segura durante o processo.\nFinalizei o acompanhamento com o resultado que tanto buscava e posso dizer que sou muito feliz por ter encontrado uma profissional tão competente, humana e acolhedora. Levarei comigo muita gratidão por todo o cuidado que recebi! 💗',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Marinna Caldareli',
       texto: 'A Dra. Ester é uma profissional de excelência! Extremamente atenciosa, competente e acolhedora. Me acompanhou durante toda a gestação com a fisioterapia pélvica, me dando todo o suporte necessário para que eu tivesse um parto normal seguro e positivo. E o cuidado continuou no pós-parto, com o trabalho de recuperação da diástase e fortalecimento da musculatura pélvica. Sou muito grata por todo o acompanhamento e carinho. Uma profissional espetacular, que recomendo de olhos fechados! 💗',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Hellen Nogueira',
       texto: 'Desde a avaliação, a Esther foi completamente acolhedora, esclareceu minhas dúvidas, explicou como seria o tratamento, super detalhista..Fiquei com muito receio de começar o tratamento, mas com esse primeiro contato me senti muitooo confortável. As sessões eram super tranquilas, engraçadas e me senti muito acolhida em todas as sessões por toda a equipe. Finalizei o tratamento muitooo feliz, grata por ter solucionado um problema que tinha a muitooo tempo. Quem precisa de uma fisioterapeuta pelvica, pode ir de olhos fechados na Esther!!!',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Thayane Fonseca',
       texto: 'A Ester é uma profissional incrível! Minha primeira gestação foi acompanhada por ela, e foi extremamente essencial para mim o acompanhamento de uma profissional tão qualificada, competente e que me guiou com as melhores orientações para meu parto e preparo durante a gestação, me ensinando sobre o fortalecimento do assoalho pélvico, e também ate a forma correta de respirar no momento do parto. E ate aprendi com ela, que quem opta por um parto via cesária, as orientações dos exercícios pélvico contribuem para uma recuperação mais rápida. Acho extremamente fundamental a realização da fisioterapia pelvica, ainda mais quando temos uma profissional tão experiente, capacitada e que inclusive foi muito flexível com os horários para que coincide com minha rotina de trabalho. Super recomendo a Ester, e sou eternamente grata pelos ensinamentos dela fazerem parte desse momento tão importante e especial da minha vida.',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Bruna Neves',
       texto: 'Procurei o espaço enquanto estava gestante. Fui orientada pelo medico obstetra. Fui com um pouco de receio pois era algo novo pra mim, porém a Ester desde a primeira consulta me passou muita tranquilidade. E ao longo das semanas aprendi os exercícios que me ajudariam no meu objetivo que era ter um parto normal. E por fim consegui alcançar esse objetivo.\nEu super recomendo quem tiver precisando de fisioterapia pélvica ir lá. A Ester é uma querida, uma ótima profissional, explica tudo direitinho e passa tranquilidade. E tambem tem a Marcela e a Bianca que nos auxiliam com muito carinho. Super indico !!!',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Jennyffer Paiva',
       texto: 'A Ester foi uma profissional muito importante durante a minha gestação. Ela é atenciosa, cuidadosa, tem carinho em explicar tudo nas sessões de Fisioterapia Pélvica e escuta o paciente. A partir das suas orientações eu consegui passar por um parto mais tranquilo e uma recuperação perfeita.',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     },
     {
       autor: 'Ramona Vieira',
       texto: 'Venho avaliar a Ester como excelwnte profissional. Dedicada e principalmente sabe exatamente exercer a profissao.\nAtenciosa, entende onde voce precisa de apoio e age com exatidao.\nEm anos nunca encontrei uma fisioteraupeuta neste nivel de profissionalismo.\nConseguiu me encorajar a continuar meu processo.\nIndico sem sombra de duvidas.\nQue Deus a abençoe.',
       estrelas: 5,
-      autorizado: false,
-      identificacaoAutorizada: false
+      autorizado: true,
+      identificacaoAutorizada: true
     }
   ];
 
