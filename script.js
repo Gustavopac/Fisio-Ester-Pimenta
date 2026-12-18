@@ -63,10 +63,6 @@
     return a;
   };
 
-  /* ==========================================
-     AVALIAÇÕES DO GOOGLE
-     ========================================== */
-
   if (c.google) {
     document.querySelectorAll('[data-google]').forEach(a => {
       a.href = c.google.url;
@@ -105,12 +101,6 @@
       );
     }
   }
-
-  /* ==========================================
-     DEPOIMENTOS REAIS - PRÉVIA PRIVADA
-     Não publique este arquivo com registros
-     ainda não autorizados pelas pacientes.
-     ========================================== */
 
   const depoimentos = [
     {
@@ -284,11 +274,6 @@
     carousel
       .querySelector('#review-preview-note')
       .after(testimonials);
-
-    /* ==========================================
-       CSS EXCLUSIVO DA SEÇÃO DE AVALIAÇÕES
-       Não altera as outras partes do site.
-       ========================================== */
 
     const style = document.createElement('style');
 
